@@ -1,0 +1,21 @@
+﻿# Rust/Cargo
+**/target/
+debug/
+release/
+# Binaries
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+# Archives
+*.zip
+*.7z
+*.tar
+*.tar.gz
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

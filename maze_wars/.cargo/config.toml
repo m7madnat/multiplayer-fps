@@ -1,0 +1,34 @@
+﻿# Windows (MSVC)
+#[target.x86_64-pc-windows-msvc]
+#rustflags = [
+#  "-L", "C:/Tools/vcpkg/installed/x64-windows/lib",
+#  "-L", "C:/Tools/vcpkg/installed/x64-windows/debug/lib",
+#  "-lSDL2",
+#  "-lSDL2_image"
+#]
+
+[target.x86_64-pc-windows-gnu]
+rustflags = [
+  "-L", "C:/msys64/ucrt64/lib",
+  "-lSDL2"
+]
+ 
+# macOS — you usually don't need custom flags if SDL2 is installed via Homebrew:
+#   brew install sdl2 sdl2_image
+# If you prefer to link manually, you can enable the block below (optional):
+
+# [target.aarch64-apple-darwin]  # Apple Silicon (M1/M2/M3)
+# rustflags = [
+#   "-L", "/opt/homebrew/opt/sdl2/lib",
+#   "-L", "/opt/homebrew/opt/sdl2_image/lib",
+#   "-lSDL2",
+#   "-lSDL2_image"
+# ]
+
+# [target.x86_64-apple-darwin]   # Intel Macs (optional)
+# rustflags = [
+#   "-L", "/usr/local/opt/sdl2/lib",
+#   "-L", "/usr/local/opt/sdl2_image/lib",
+#   "-lSDL2",
+#   "-lSDL2_image"
+# ]

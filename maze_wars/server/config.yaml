@@ -1,0 +1,5 @@
+bind_addr: "0.0.0.0:40000"
+tick_hz: 30
+levels: ["level1.map", "level2.map", "level3.map"]
+current_level: "level1.map"
+max_players: 16

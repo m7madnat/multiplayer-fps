@@ -1,0 +1,4 @@
+# maze_wars/Cargo.toml  (ROOT)
+[workspace]
+members = ["client", "server", "common"]
+resolver = "2"
